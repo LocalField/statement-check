@@ -1,0 +1,402 @@
+[
+ {
+  "name": "isCCMDirac_iff_modelOp",
+  "row": 0,
+  "claim": "The CCM condition set on the carrier is exactly the trainable family {modelOp θ : θ ∈ ℝ¹⁰}"
+ },
+ {
+  "name": "diracY_injective",
+  "row": 0,
+  "claim": "The CCM condition set on the carrier is exactly the trainable family {modelOp θ : θ ∈ ℝ¹⁰}"
+ },
+ {
+  "name": "isCCMDirac_modelOp",
+  "row": 1,
+  "claim": "Every trainable θ gives a CCM Dirac operator"
+ },
+ {
+  "name": "modelTriples_eq",
+  "row": 1,
+  "claim": "Every trainable θ gives a CCM Dirac operator"
+ },
+ {
+  "name": "commute_gammaMix_iff",
+  "row": 2,
+  "claim": "Evenness for Γm cuts M₂(ℍ) ⊕ M₄(ℂ) to the Pati–Salam algebra"
+ },
+ {
+  "name": "orderOne_selects_AF",
+  "row": 3,
+  "claim": "Among A_F ⊆ S ⊆ A_PS, only A_F makes D order-one"
+ },
+ {
+  "name": "kms_unique",
+  "row": 4,
+  "claim": "KMS uniqueness; Gibbs is the unique free-energy minimiser"
+ },
+ {
+  "name": "freeEnergy_eq_iff_gibbs",
+  "row": 4,
+  "claim": "KMS uniqueness; Gibbs is the unique free-energy minimiser"
+ },
+ {
+  "name": "fuzzyModel",
+  "row": 5,
+  "claim": "The vacuum is an even real datum of KO 2 with order zero and order one, uniform in N, L, θ"
+ },
+ {
+  "name": "fuzzyData_signs",
+  "row": 5,
+  "claim": "The vacuum is an even real datum of KO 2 with order zero and order one, uniform in N, L, θ"
+ },
+ {
+  "name": "fuzzy_orderOne",
+  "row": 5,
+  "claim": "The vacuum is an even real datum of KO 2 with order zero and order one, uniform in N, L, θ"
+ },
+ {
+  "name": "fuzzy_J_opposite",
+  "row": 5,
+  "claim": "The vacuum is an even real datum of KO 2 with order zero and order one, uniform in N, L, θ"
+ },
+ {
+  "name": "base_orderOne_needs_opposite",
+  "row": 5,
+  "claim": "The vacuum is an even real datum of KO 2 with order zero and order one, uniform in N, L, θ"
+ },
+ {
+  "name": "fuzzyFluct",
+  "row": 6,
+  "claim": "Inner fluctuations stay KO 2 and order-one"
+ },
+ {
+  "name": "fuzzyFluct_orderOne",
+  "row": 6,
+  "claim": "Inner fluctuations stay KO 2 and order-one"
+ },
+ {
+  "name": "trace_four_norms",
+  "row": 7,
+  "claim": "Tr D_A⁴ = 4(Laplacian² + Yang–Mills + Higgs kinetic), exactly"
+ },
+ {
+  "name": "RealEvenData.form_symm",
+  "row": 8,
+  "claim": "The chiral form ⟨Jξ, D_A η⟩ is antisymmetric and nonzero on H⁺ (nonzero for the vacuum Higgs)"
+ },
+ {
+  "name": "chiral_witness",
+  "row": 8,
+  "claim": "The chiral form ⟨Jξ, D_A η⟩ is antisymmetric and nonzero on H⁺ (nonzero for the vacuum Higgs)"
+ },
+ {
+  "name": "product_orderOne_iff",
+  "row": 9,
+  "claim": "The product is order-one iff D_F is"
+ },
+ {
+  "name": "product_orderOne_fails_majoranaLH",
+  "row": 9,
+  "claim": "The product is order-one iff D_F is"
+ },
+ {
+  "name": "gauge_covariance_sub",
+  "row": 10,
+  "claim": "Gauge and Higgs covariance hold for any `*`-subalgebra S of the carrier with [∇⁰_μ, S] ⊆ S"
+ },
+ {
+  "name": "higgs_covariance_sub",
+  "row": 10,
+  "claim": "Gauge and Higgs covariance hold for any `*`-subalgebra S of the carrier with [∇⁰_μ, S] ⊆ S"
+ },
+ {
+  "name": "ym_gauge_invariant",
+  "row": 11,
+  "claim": "Yang–Mills term and Tr D⁴, Tr D² are gauge invariant"
+ },
+ {
+  "name": "trace_four_conj",
+  "row": 11,
+  "claim": "Yang–Mills term and Tr D⁴, Tr D² are gauge invariant"
+ },
+ {
+  "name": "trace_two_conj",
+  "row": 11,
+  "claim": "Yang–Mills term and Tr D⁴, Tr D² are gauge invariant"
+ },
+ {
+  "name": "exp_mem_starSub",
+  "row": 12,
+  "claim": "Unitaries are sampled as exp X; exp X lies in the carrier algebra and is unitary for anti-Hermitian X (any `*`-subalgebra of matrices is closed, so closed under exp)"
+ },
+ {
+  "name": "exp_unitary_of_skew",
+  "row": 12,
+  "claim": "Unitaries are sampled as exp X; exp X lies in the carrier algebra and is unitary for anti-Hermitian X (any `*`-subalgebra of matrices is closed, so closed under exp)"
+ },
+ {
+  "name": "exp_gauge_unitary_complex",
+  "row": 12,
+  "claim": "Unitaries are sampled as exp X; exp X lies in the carrier algebra and is unitary for anti-Hermitian X (any `*`-subalgebra of matrices is closed, so closed under exp)"
+ },
+ {
+  "name": "exp_gauge_unitary",
+  "row": 12,
+  "claim": "Unitaries are sampled as exp X; exp X lies in the carrier algebra and is unitary for anti-Hermitian X (any `*`-subalgebra of matrices is closed, so closed under exp)"
+ },
+ {
+  "name": "action_rot",
+  "row": 13,
+  "claim": "The action is O(4)-invariant under ∇_μ ↦ Σ R_μν ∇_ν (any RᵀR = 1, including ∇ ↦ −∇); a non-orthogonal R breaks it"
+ },
+ {
+  "name": "action_neg",
+  "row": 13,
+  "claim": "The action is O(4)-invariant under ∇_μ ↦ Σ R_μν ∇_ν (any RᵀR = 1, including ∇ ↦ −∇); a non-orthogonal R breaks it"
+ },
+ {
+  "name": "rot_conjTranspose",
+  "row": 13,
+  "claim": "The action is O(4)-invariant under ∇_μ ↦ Σ R_μν ∇_ν (any RᵀR = 1, including ∇ ↦ −∇); a non-orthogonal R breaks it"
+ },
+ {
+  "name": "rot_scale_witness",
+  "row": 13,
+  "claim": "The action is O(4)-invariant under ∇_μ ↦ Σ R_μν ∇_ν (any RᵀR = 1, including ∇ ↦ −∇); a non-orthogonal R breaks it"
+ },
+ {
+  "name": "action_factor",
+  "row": 14,
+  "claim": "At A = H = 0, S_g = d_F[Tr D_B⁴ + (g + 2 Tr D_F²/d_F) Tr D_B²] + d_B(g Tr D_F² + Tr D_F⁴): θ enters the base only through Tr D_F²"
+ },
+ {
+  "name": "vac_action_factor",
+  "row": 14,
+  "claim": "At A = H = 0, S_g = d_F[Tr D_B⁴ + (g + 2 Tr D_F²/d_F) Tr D_B²] + d_B(g Tr D_F² + Tr D_F⁴): θ enters the base only through Tr D_F²"
+ },
+ {
+  "name": "vac_gauge_covariance",
+  "row": 17,
+  "claim": "Covariance: A′ and H′ stay in the complex carriers"
+ },
+ {
+  "name": "vac_higgs_covariance",
+  "row": 17,
+  "claim": "Covariance: A′ and H′ stay in the complex carriers"
+ },
+ {
+  "name": "vac_DA_gauge_covariance",
+  "row": 17,
+  "claim": "Covariance: A′ and H′ stay in the complex carriers"
+ },
+ {
+  "name": "real_orderZero",
+  "row": 23,
+  "claim": "The axiom theorems (order zero, order one, J opposite) hold for real data"
+ },
+ {
+  "name": "real_orderOne",
+  "row": 23,
+  "claim": "The axiom theorems (order zero, order one, J opposite) hold for real data"
+ },
+ {
+  "name": "real_J_opposite",
+  "row": 23,
+  "claim": "The axiom theorems (order zero, order one, J opposite) hold for real data"
+ },
+ {
+  "name": "finrank_skewReal",
+  "row": 24,
+  "claim": "The gauge algebra u(N) ⊕ sp(N) ⊕ u(3N) has dimension 12N² + N; A ↦ A + JAJ⁻¹ is injective on it"
+ },
+ {
+  "name": "finrank_skew_matrix_AF",
+  "row": 24,
+  "claim": "The gauge algebra u(N) ⊕ sp(N) ⊕ u(3N) has dimension 12N² + N; A ↦ A + JAJ⁻¹ is injective on it"
+ },
+ {
+  "name": "phys_injective",
+  "row": 24,
+  "claim": "The gauge algebra u(N) ⊕ sp(N) ⊕ u(3N) has dimension 12N² + N; A ↦ A + JAJ⁻¹ is injective on it"
+ },
+ {
+  "name": "finrank_phys_skewReal",
+  "row": 24,
+  "claim": "The gauge algebra u(N) ⊕ sp(N) ⊕ u(3N) has dimension 12N² + N; A ↦ A + JAJ⁻¹ is injective on it"
+ },
+ {
+  "name": "finrank_skewRealU",
+  "row": 25,
+  "claim": "Tr_{H_F} A = 0 is a genuine cut of N² (11N² + N remain)"
+ },
+ {
+  "name": "finrank_phys_skewRealU",
+  "row": 25,
+  "claim": "Tr_{H_F} A = 0 is a genuine cut of N² (11N² + N remain)"
+ },
+ {
+  "name": "vacNab_eq_physMap",
+  "row": 27,
+  "claim": "The cut splits as so(N) (a shift of L) ⊕ i·Sym(N): ad(L) ⊗ 1 = ψ(L·1) + Jψ(L·1)J⁻¹ and τ(L·1) = 32L, so Re τ is absorbed by L, and the record's (L, M with Re τ(M) = 0) is injective and reaches every ∇. The count N(N+1)/2 = N² − N(N−1)/2 is arithmetic on `finrank_skewRealU` (no finrank statement for the record's cut)"
+ },
+ {
+  "name": "tau_scal",
+  "row": 27,
+  "claim": "The cut splits as so(N) (a shift of L) ⊕ i·Sym(N): ad(L) ⊗ 1 = ψ(L·1) + Jψ(L·1)J⁻¹ and τ(L·1) = 32L, so Re τ is absorbed by L, and the record's (L, M with Re τ(M) = 0) is injective and reaches every ∇. The count N(N+1)/2 = N² − N(N−1)/2 is arithmetic on `finrank_skewRealU` (no finrank statement for the record's cut)"
+ },
+ {
+  "name": "recNab_injective",
+  "row": 27,
+  "claim": "The cut splits as so(N) (a shift of L) ⊕ i·Sym(N): ad(L) ⊗ 1 = ψ(L·1) + Jψ(L·1)J⁻¹ and τ(L·1) = 32L, so Re τ is absorbed by L, and the record's (L, M with Re τ(M) = 0) is injective and reaches every ∇. The count N(N+1)/2 = N² − N(N−1)/2 is arithmetic on `finrank_skewRealU` (no finrank statement for the record's cut)"
+ },
+ {
+  "name": "recNab_surjective",
+  "row": 27,
+  "claim": "The cut splits as so(N) (a shift of L) ⊕ i·Sym(N): ad(L) ⊗ 1 = ψ(L·1) + Jψ(L·1)J⁻¹ and τ(L·1) = 32L, so Re τ is absorbed by L, and the record's (L, M with Re τ(M) = 0) is injective and reaches every ∇. The count N(N+1)/2 = N² − N(N−1)/2 is arithmetic on `finrank_skewRealU` (no finrank statement for the record's cut)"
+ },
+ {
+  "name": "unimodular_not_gauge_invariant",
+  "row": 28,
+  "claim": "The local cut Tr_{H_F} A = 0, and the record's τ_μ = 0, is **not** gauge-invariant at N = 2: a real unitary that mixes the base index with colour maps a unimodular A out of it, for every L. The same swap embeds at every N ≥ 2 (not in Lean)"
+ },
+ {
+  "name": "real_unimodular_not_gauge_invariant",
+  "row": 28,
+  "claim": "The local cut Tr_{H_F} A = 0, and the record's τ_μ = 0, is **not** gauge-invariant at N = 2: a real unitary that mixes the base index with colour maps a unimodular A out of it, for every L. The same swap embeds at every N ≥ 2 (not in Lean)"
+ },
+ {
+  "name": "tau_condY",
+  "row": 28,
+  "claim": "The local cut Tr_{H_F} A = 0, and the record's τ_μ = 0, is **not** gauge-invariant at N = 2: a real unitary that mixes the base index with colour maps a unimodular A out of it, for every L. The same swap embeds at every N ≥ 2 (not in Lean)"
+ },
+ {
+  "name": "tau_conj_condY",
+  "row": 28,
+  "claim": "The local cut Tr_{H_F} A = 0, and the record's τ_μ = 0, is **not** gauge-invariant at N = 2: a real unitary that mixes the base index with colour maps a unimodular A out of it, for every L. The same swap embeds at every N ≥ 2 (not in Lean)"
+ },
+ {
+  "name": "trace_gauge_invariant",
+  "row": 29,
+  "claim": "The global cut Tr_H A = 0 (record: tr τ_μ = 0, one condition per μ) is gauge-invariant. It is not automatic: the constant central colour mode has Tr_H = 12iN². At N = 1 it equals the local cut"
+ },
+ {
+  "name": "trace_psi",
+  "row": 29,
+  "claim": "The global cut Tr_H A = 0 (record: tr τ_μ = 0, one condition per μ) is gauge-invariant. It is not automatic: the constant central colour mode has Tr_H = 12iN². At N = 1 it equals the local cut"
+ },
+ {
+  "name": "trace_psi_centralColour",
+  "row": 29,
+  "claim": "The global cut Tr_H A = 0 (record: tr τ_μ = 0, one condition per μ) is gauge-invariant. It is not automatic: the constant central colour mode has Tr_H = 12iN². At N = 1 it equals the local cut"
+ },
+ {
+  "name": "trF_one_eq_zero_iff",
+  "row": 29,
+  "claim": "The global cut Tr_H A = 0 (record: tr τ_μ = 0, one condition per μ) is gauge-invariant. It is not automatic: the constant central colour mode has Tr_H = 12iN². At N = 1 it equals the local cut"
+ },
+ {
+  "name": "unimodular_gauge_invariant_one",
+  "row": 29,
+  "claim": "The global cut Tr_H A = 0 (record: tr τ_μ = 0, one condition per μ) is gauge-invariant. It is not automatic: the constant central colour mode has Tr_H = 12iN². At N = 1 it equals the local cut"
+ },
+ {
+  "name": "oneA_real_mem",
+  "row": 30,
+  "claim": "Real one-forms' gauge parts lie in M_N(ℝ) ⊗ π_F(A_F)"
+ },
+ {
+  "name": "realAlg_le_span_oneA",
+  "row": 31,
+  "claim": "... and span it **only** when some c[L_μ, n₀] = 1; that fails at N = 1 and holds for an N = 2 witness"
+ },
+ {
+  "name": "oneA_N1",
+  "row": 31,
+  "claim": "... and span it **only** when some c[L_μ, n₀] = 1; that fails at N = 1 and holds for an N = 2 witness"
+ },
+ {
+  "name": "exists_unit_commutator_two",
+  "row": 31,
+  "claim": "... and span it **only** when some c[L_μ, n₀] = 1; that fails at N = 1 and holds for an N = 2 witness"
+ },
+ {
+  "name": "real_gauge_covariance",
+  "row": 32,
+  "claim": "Covariance: for a unitary u of the real carrier, A′ stays in the real carrier and H′ in the real Higgs carrier"
+ },
+ {
+  "name": "real_higgs_covariance",
+  "row": 32,
+  "claim": "Covariance: for a unitary u of the real carrier, A′ stays in the real carrier and H′ in the real Higgs carrier"
+ },
+ {
+  "name": "real_DA_gauge_covariance",
+  "row": 32,
+  "claim": "Covariance: for a unitary u of the real carrier, A′ stays in the real carrier and H′ in the real Higgs carrier"
+ },
+ {
+  "name": "oneForm_F",
+  "row": 33,
+  "claim": "π_F(a)[D(Y), π_F(b)] = Ω(P₁, P₂), P₁ = λ_a(q_b − λ_b), P₂ = −q_a(q_b − λ_b)"
+ },
+ {
+  "name": "higgsPhi_mem",
+  "row": 34,
+  "claim": "φ ↦ H(φ) = Ψ(φ^†, φ) lands in the real Higgs carrier, is Hermitian, and fills its Hermitian part"
+ },
+ {
+  "name": "higgsPhi_conjTranspose",
+  "row": 34,
+  "claim": "φ ↦ H(φ) = Ψ(φ^†, φ) lands in the real Higgs carrier, is Hermitian, and fills its Hermitian part"
+ },
+ {
+  "name": "exists_higgsPhi",
+  "row": 34,
+  "claim": "φ ↦ H(φ) = Ψ(φ^†, φ) lands in the real Higgs carrier, is Hermitian, and fills its Hermitian part"
+ },
+ {
+  "name": "higgsPhi_injective",
+  "row": 35,
+  "claim": "... and is injective as soon as one of Y_ν, Y_e, Y_u, Y_d is nonzero: φ ∈ M_N(ℝ) ⊗ ℍ (4N²) are exact coordinates"
+ },
+ {
+  "name": "higgsPhi_model",
+  "row": 35,
+  "claim": "... and is injective as soon as one of Y_ν, Y_e, Y_u, Y_d is nonzero: φ ∈ M_N(ℝ) ⊗ ℍ (4N²) are exact coordinates"
+ },
+ {
+  "name": "piTriples_eq",
+  "row": 37,
+  "claim": "Every real record decodes in Lean: its generators and frame are the model's (`piTriples_eq`: the model's π_F matrices are `bimodLCCM (gen k)`), its A_μ lie in the record's cut with Tr_{H_F} A_μ = i·τ_μ, and its (∇, Φ) is an admissible configuration, so D_A is an even real datum of KO 2"
+ },
+ {
+  "name": "recM_mem",
+  "row": 37,
+  "claim": "Every real record decodes in Lean: its generators and frame are the model's (`piTriples_eq`: the model's π_F matrices are `bimodLCCM (gen k)`), its A_μ lie in the record's cut with Tr_{H_F} A_μ = i·τ_μ, and its (∇, Φ) is an admissible configuration, so D_A is an even real datum of KO 2"
+ },
+ {
+  "name": "tau_recM",
+  "row": 37,
+  "claim": "Every real record decodes in Lean: its generators and frame are the model's (`piTriples_eq`: the model's π_F matrices are `bimodLCCM (gen k)`), its A_μ lie in the record's cut with Tr_{H_F} A_μ = i·τ_μ, and its (∇, Φ) is an admissible configuration, so D_A is an even real datum of KO 2"
+ },
+ {
+  "name": "RealRecord.admissible",
+  "row": 37,
+  "claim": "Every real record decodes in Lean: its generators and frame are the model's (`piTriples_eq`: the model's π_F matrices are `bimodLCCM (gen k)`), its A_μ lie in the record's cut with Tr_{H_F} A_μ = i·τ_μ, and its (∇, Φ) is an admissible configuration, so D_A is an even real datum of KO 2"
+ },
+ {
+  "name": "RealRecord.datum",
+  "row": 37,
+  "claim": "Every real record decodes in Lean: its generators and frame are the model's (`piTriples_eq`: the model's π_F matrices are `bimodLCCM (gen k)`), its A_μ lie in the record's cut with Tr_{H_F} A_μ = i·τ_μ, and its (∇, Φ) is an admissible configuration, so D_A is an even real datum of KO 2"
+ },
+ {
+  "name": "RecordFrame.lean",
+  "row": 37,
+  "claim": "Every real record decodes in Lean: its generators and frame are the model's (`piTriples_eq`: the model's π_F matrices are `bimodLCCM (gen k)`), its A_μ lie in the record's cut with Tr_{H_F} A_μ = i·τ_μ, and its (∇, Φ) is an admissible configuration, so D_A is an even real datum of KO 2"
+ },
+ {
+  "name": "RecordDecode.lean",
+  "row": 37,
+  "claim": "Every real record decodes in Lean: its generators and frame are the model's (`piTriples_eq`: the model's π_F matrices are `bimodLCCM (gen k)`), its A_μ lie in the record's cut with Tr_{H_F} A_μ = i·τ_μ, and its (∇, Φ) is an admissible configuration, so D_A is an even real datum of KO 2"
+ }
+]
