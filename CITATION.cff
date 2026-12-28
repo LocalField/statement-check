@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "statement-check: does an AI-written Lean statement say what was asked?"
+type: software
+version: 0.1.0
+date-released: 2026-12-27
+license: Apache-2.0
+repository-code: "https://github.com/LocalField/statement-check"
+authors:
+  - given-names: Brody
+    email: Brody01728@gmail.com
+    orcid: "https://orcid.org/0009-0007-8604-5996"
+abstract: >-
+  A Lean 4 tool that compares a candidate statement with a trusted theorem. The equivalence has to hold after the
+  statement's specific content is replaced by variables, so a candidate is not accepted just because it is true. Every
+  acceptance, countermodel and refutation is checked by the Lean kernel. Includes a calibration on 75 theorems, with
+  every recorded verdict.
+keywords:
+  - Lean 4
+  - Mathlib
+  - autoformalization
+  - formal verification
+  - AI safety
