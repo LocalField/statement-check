@@ -33,16 +33,21 @@ def one(job):
         return 0
     out.unlink(missing_ok=True)
     src.write_text("import Calibration.Generate\nset_option maxHeartbeats 0\n"
-                   f"#statement_project CCM Compatibility\n{cmd}\n")
+                   f"#statement_project CCM Compatibility\n{cmd}\n"
+                   '#eval show IO Unit from StatementCheck.emit (Lean.Json.mkObj [("set", "done")])\n')
     lean = os.environ.get("CALIB_LEAN", "lake env lean").split()
     t = time.time()
     with (RUN / f"{part}_{tag}.log").open("w") as log:
         rc = subprocess.run(lean + [str(src)], cwd=HERE, stdout=log, stderr=log,
                             env={**os.environ, "STATEMENT_CHECK_OUT": str(out)}).returncode
-    if rc == 0:
-        out.touch(); ok.touch()
-    print(f"{part}_{tag} rc={rc} {time.time() - t:.0f}s", flush=True)
-    return rc
+    # a tactic can log an error without stopping the job, so completion is the final `done` row, not the exit code
+    last = out.read_text().splitlines()[-1:] if out.exists() else []
+    finished = bool(last) and json.loads(last[0])["set"] == "done"
+    if finished:
+        ok.touch()
+    note = "" if finished else "  INCOMPLETE" if rc == 0 else f"  INCOMPLETE (exit {rc})"
+    print(f"{part}_{tag} {time.time() - t:.0f}s{note}{' (logged an error)' if finished and rc else ''}", flush=True)
+    return 0 if finished else 1
 
 
 def run(workers):
@@ -50,7 +55,7 @@ def run(workers):
     (RUN / "config.json").write_text(json.dumps({"mode": "tests", "refs": "refs.json"}))
     with ThreadPoolExecutor(workers) as ex:
         bad = sum(rc != 0 for rc in ex.map(one, jobs()))
-    print("failed jobs:", bad)
+    print("incomplete jobs:", bad)
     return bad != 0
 
 
