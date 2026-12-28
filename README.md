@@ -1,5 +1,7 @@
 # statement-check
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25702699.svg)](https://doi.org/10.5281/zenodo.25702699)
+
 Does an AI-written Lean statement say what was asked?
 
 Lean checks that a proof establishes its statement. It does not check that the statement is the one you meant. This
@@ -85,7 +87,7 @@ Lean and Mathlib v4.29.1. In `lakefile.toml`:
 [[require]]
 name = "statementCheck"
 git = "https://github.com/LocalField/statement-check"
-rev = "main"
+rev = "v0.1.0"
 ```
 
 If your statements use your own definitions, name their namespaces once per file so they are unfolded:
