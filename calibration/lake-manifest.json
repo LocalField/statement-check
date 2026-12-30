@@ -3,12 +3,15 @@
  "packagesDir": ".lake/packages",
  "packages": [
   {
-   "type": "path",
+   "url": "https://github.com/LocalField/statement-check.git",
+   "type": "git",
+   "subDir": null,
    "scope": "",
+   "rev": "d7e4a16bbd91a7045375e7c8495cad3a59c5576a",
    "name": "statementCheck",
    "manifestFile": "lake-manifest.json",
+   "inputRev": "v0.1.0",
    "inherited": false,
-   "dir": "..",
    "configFile": "lakefile.lean"
   },
   {
