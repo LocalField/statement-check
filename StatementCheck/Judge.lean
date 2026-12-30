@@ -1030,7 +1030,7 @@ def refLevelFrom (lvl : Nat) (S : Expr) (keys : Array Expr) : MetaM (Option RefL
   let audit := (if cmA?.isSome then "A" else "") ++ (if cmB?.isSome then "B" else "") ++
     (if cmC?.isSome then "C" else "")
   let ps := (collectLevelParams (keys.foldl (fun st k => collectLevelParams st k) {}) S).params.toList
-  let zeros := ps.map fun _ => levelZero
+  let zeros := ps.map fun _ => Level.zero
   let S0 := S.instantiateLevelParams ps zeros
   let keys0 := keys.map (·.instantiateLevelParams ps zeros)
   let cache ← IO.mkRef (#[] : Array (Name × Expr))
@@ -1219,7 +1219,7 @@ def atomizedLeaf (a b : Expr) : MetaM (Option Expr) := do
   quantSubs b acc
   let subs ← acc.get
   if subs.isEmpty then return none
-  withLocalDeclsDND (subs.mapIdx fun i _ => (Name.mkSimple s!"q{i}", mkSort levelZero)) fun ps => do
+  withLocalDeclsDND (subs.mapIdx fun i _ => (Name.mkSimple s!"q{i}", mkSort Level.zero)) fun ps => do
     let repl (e : Expr) : Expr := e.replace fun t => (subs.findIdx? (· == t)).map (ps[·]!)
     match ← runTac (mkIff (repl a) (repl b)) (← `(tactic| (tauto; done))) with
     | some p =>

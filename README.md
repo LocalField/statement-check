@@ -81,7 +81,7 @@ The held-out and model-output records are not in this repository yet.
 
 ## Use
 
-Lean and Mathlib v4.29.1. In `lakefile.toml`:
+Lean and Mathlib v4.35.0-rc3. In `lakefile.toml`:
 
 ```toml
 [[require]]
